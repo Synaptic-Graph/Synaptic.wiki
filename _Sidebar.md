@@ -8,11 +8,13 @@
 
 **Concepts**
 - [Architecture](Architecture)
+- [Repository Memory](Repository-Memory)
 - [Languages](Languages)
 - [Synaptic vs Other Tools](Synaptic-vs-Other-Tools)
 
 **Using Synaptic**
 - [Commands](Commands)
+- [API Maintenance](Commands#api)
 - [Extraction](Extraction)
 - [Querying](Querying)
 - [Cross-Language Edges](Cross-Language-Edges)
